@@ -1,0 +1,222 @@
+{
+ "replicates": 20000,
+ "seed": 20261014,
+ "results": [
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 0.0,
+   "median_weight_error": 9.930136612989092e-16,
+   "p90_weight_error": 9.930136612989092e-16,
+   "share_within_0_25": 1.0,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 0.25,
+   "median_weight_error": 0.1627146270110968,
+   "p90_weight_error": 0.35528342346137703,
+   "share_within_0_25": 0.73325,
+   "share_in_ordered_box": 0.9998
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 0.5,
+   "median_weight_error": 0.3256704023693172,
+   "p90_weight_error": 0.7049593865321715,
+   "share_within_0_25": 0.3659,
+   "share_in_ordered_box": 0.954
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 1.0,
+   "median_weight_error": 0.6684576674713879,
+   "p90_weight_error": 1.319486250420058,
+   "share_within_0_25": 0.10925,
+   "share_in_ordered_box": 0.631
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 0.0,
+   "median_weight_error": 4.965068306494546e-16,
+   "p90_weight_error": 4.965068306494546e-16,
+   "share_within_0_25": 1.0,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 0.25,
+   "median_weight_error": 0.15168431931633633,
+   "p90_weight_error": 0.3534802379909433,
+   "share_within_0_25": 0.7465,
+   "share_in_ordered_box": 0.9999
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 0.5,
+   "median_weight_error": 0.30473931340161264,
+   "p90_weight_error": 0.6912520851223323,
+   "share_within_0_25": 0.41185,
+   "share_in_ordered_box": 0.968
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 1.0,
+   "median_weight_error": 0.626682167419015,
+   "p90_weight_error": 1.2958284410647427,
+   "share_within_0_25": 0.18115,
+   "share_in_ordered_box": 0.72255
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 0.0,
+   "median_weight_error": 4.440892098500626e-16,
+   "p90_weight_error": 4.440892098500626e-16,
+   "share_within_0_25": 1.0,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 0.25,
+   "median_weight_error": 0.14786524591273664,
+   "p90_weight_error": 0.3547928961823451,
+   "share_within_0_25": 0.74845,
+   "share_in_ordered_box": 0.99975
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 0.5,
+   "median_weight_error": 0.29649619342597583,
+   "p90_weight_error": 0.6956464110149437,
+   "share_within_0_25": 0.42565,
+   "share_in_ordered_box": 0.965
+  },
+  {
+   "zone": "main zone (9 stations)",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 1.0,
+   "median_weight_error": 0.6113803447696453,
+   "p90_weight_error": 1.2890375535534604,
+   "share_within_0_25": 0.1962,
+   "share_in_ordered_box": 0.73995
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 0.0,
+   "median_weight_error": 2.482534153247273e-15,
+   "p90_weight_error": 2.482534153247273e-15,
+   "share_within_0_25": 1.0,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 0.25,
+   "median_weight_error": 0.12499562072032147,
+   "p90_weight_error": 0.2751147398393114,
+   "share_within_0_25": 0.86215,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 0.5,
+   "median_weight_error": 0.2613878009152229,
+   "p90_weight_error": 0.5502301089396832,
+   "share_within_0_25": 0.47405,
+   "share_in_ordered_box": 0.9924
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 1000.0,
+   "reading_error_mm": 1.0,
+   "median_weight_error": 0.6354644220232017,
+   "p90_weight_error": 1.131710217080853,
+   "share_within_0_25": 0.1288,
+   "share_in_ordered_box": 0.72255
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 0.0,
+   "median_weight_error": 2.2315206618374916e-15,
+   "p90_weight_error": 2.2315206618374916e-15,
+   "share_within_0_25": 1.0,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 0.25,
+   "median_weight_error": 0.11390738793262592,
+   "p90_weight_error": 0.26775508193049463,
+   "share_within_0_25": 0.873,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 0.5,
+   "median_weight_error": 0.24325743698417468,
+   "p90_weight_error": 0.5450189115481248,
+   "share_within_0_25": 0.51245,
+   "share_in_ordered_box": 0.9963
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 3000.0,
+   "reading_error_mm": 1.0,
+   "median_weight_error": 0.6080406394322715,
+   "p90_weight_error": 1.1176034774060057,
+   "share_within_0_25": 0.1815,
+   "share_in_ordered_box": 0.79725
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 0.0,
+   "median_weight_error": 2.482534153247273e-15,
+   "p90_weight_error": 2.482534153247273e-15,
+   "share_within_0_25": 1.0,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 0.25,
+   "median_weight_error": 0.11285999206590482,
+   "p90_weight_error": 0.26945833544030345,
+   "share_within_0_25": 0.87175,
+   "share_in_ordered_box": 1.0
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 0.5,
+   "median_weight_error": 0.24553942487897168,
+   "p90_weight_error": 0.5463254420904478,
+   "share_within_0_25": 0.50775,
+   "share_in_ordered_box": 0.99655
+  },
+  {
+   "zone": "all positive stations",
+   "new_interval_hours": 10000.0,
+   "reading_error_mm": 1.0,
+   "median_weight_error": 0.6016634736624007,
+   "p90_weight_error": 1.1141351501194265,
+   "share_within_0_25": 0.18665,
+   "share_in_ordered_box": 0.8106
+  }
+ ]
+}

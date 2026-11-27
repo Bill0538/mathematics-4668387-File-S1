@@ -1,0 +1,110 @@
+{
+ "units": "pressure-normalized active hours; columns H, M, L; rows = interval 1 (day 0-65), interval 2 (day 65-291)",
+ "main_pressure_classifier": {
+  "event_window_hours": {
+   "6": [
+    [
+     66.08847874848361,
+     233.4578220142816,
+     1091.8550881261237
+    ],
+    [
+     303.0185870785462,
+     724.6267464719874,
+     1965.3533144968796
+    ]
+   ],
+   "24": [
+    [
+     186.22867314117653,
+     456.39602032053597,
+     748.7766954271764
+    ],
+    [
+     835.8317800128812,
+     1132.2510689250848,
+     1024.915799109447
+    ]
+   ],
+   "72": [
+    [
+     365.6814516067338,
+     764.0408256198616,
+     261.6791116622935
+    ],
+    [
+     1710.6448720475992,
+     882.1254768624331,
+     400.2282991373809
+    ]
+   ]
+  },
+  "event_counts": {
+   "H": 75,
+   "M": 246,
+   "L": 350
+  },
+  "threshold_quantiles": [
+   0.75,
+   0.9,
+   0.98
+  ]
+ },
+ "alternative_composite_classifier": {
+  "E_24h": [
+   [
+    274.09257569136753,
+    480.2703009704574,
+    637.038512227064
+   ],
+   [
+    391.8740785442365,
+    1238.39352272135,
+    1362.7310467818265
+   ]
+  ],
+  "event_counts": {
+   "H": 31,
+   "M": 84,
+   "L": 186
+  },
+  "three_level_ratio": 2.0788463912201047
+ },
+ "operating_hours_cumulative": [
+  0.0,
+  1391.4013888888887,
+  4334.374166666666
+ ],
+ "three_level_eoh_cumulative": [
+  0.0,
+  1799.8324526161775,
+  6233.317878789063
+ ],
+ "hard_fit_floating_point_reductions": {
+  "note": "Original normalized-coordinate cumulative reductions. These scalar sufficient statistics preserve archival floating-point arithmetic; all mathematical exposure rows above remain unchanged. No bucket history is included.",
+  "operating": {
+   "training_hours": 1391.4013888888887,
+   "training_exposure": 1391.4013888888887,
+   "total_exposure": 4334.374166668661
+  },
+  "pressure": {
+   "training_hours": 1391.4013888888887,
+   "training_exposure": 1391.401388888889,
+   "total_exposure": 4384.40003693831
+  },
+  "two_level": {
+   "training_hours": 1391.4013888888887,
+   "training_exposure": 1666.8119718011171,
+   "total_exposure": 5503.2746979672775
+  },
+  "three_level": {
+   "training_hours": 1391.4013888888887,
+   "training_exposure": 1799.8324526163935,
+   "total_exposure": 6233.317878791991
+  }
+ },
+ "undecidable_hours_by_interval": [
+  142.619,
+  433.08
+ ]
+}

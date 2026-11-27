@@ -1,0 +1,59 @@
+{
+ "undecidable_hours": [
+  142.619,
+  433.08
+ ],
+ "bounds": {
+  "operating": {
+   "lower": {
+    "rho": 1.918470444782948,
+    "main_zone_rmse_mm": 8.299837491217453,
+    "all_station_rmse_mm": 7.101157847269509
+   },
+   "recorded": {
+    "rho": 2.1151141584872963,
+    "main_zone_rmse_mm": 7.557785580351165,
+    "all_station_rmse_mm": 7.149120878791802
+   },
+   "upper": {
+    "rho": 2.4263686990234663,
+    "main_zone_rmse_mm": 6.467988597059338,
+    "all_station_rmse_mm": 7.348721138950442
+   }
+  },
+  "pressure": {
+   "lower": {
+    "rho": 1.9510814000427212,
+    "main_zone_rmse_mm": 8.174523395037756,
+    "all_station_rmse_mm": 7.104820835930425
+   },
+   "recorded": {
+    "rho": 2.151067745043354,
+    "main_zone_rmse_mm": 7.425991902849324,
+    "all_station_rmse_mm": 7.164547862239429
+   },
+   "upper": {
+    "rho": 2.4676131191826314,
+    "main_zone_rmse_mm": 6.333767985690117,
+    "all_station_rmse_mm": 7.386054015341693
+   }
+  },
+  "three_level": {
+   "lower": {
+    "rho": 2.2342641007990847,
+    "main_zone_rmse_mm": 7.126374285419482,
+    "all_station_rmse_mm": 7.208004736222246
+   },
+   "recorded": {
+    "rho": 2.4632767454151168,
+    "main_zone_rmse_mm": 6.347746869543801,
+    "all_station_rmse_mm": 7.382013529258766
+   },
+   "upper": {
+    "rho": 2.8257659607281824,
+    "main_zone_rmse_mm": 5.312088447126021,
+    "all_station_rmse_mm": 7.808338157926143
+   }
+  }
+ }
+}

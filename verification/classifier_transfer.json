@@ -1,0 +1,57 @@
+{
+  "rho": 2.0788463912201047,
+  "metrics": {
+    "exact": {
+      "main_zone_rmse_mm": 7.688566054616585,
+      "main_zone_mae_mm": 6.598824113765258,
+      "main_zone_mape_percent": 14.345579737573205,
+      "main_zone_bias_mm": -6.590789567032657,
+      "maximum_depth_rmse_mm": 7.079787166528236,
+      "all_station_rmse_mm": 7.248612689963458,
+      "outer_rmse_mm": 7.051663586522237,
+      "mae_mm": 5.933205223154707,
+      "mape_percent": 35.00651700721273,
+      "bias_mm": 0.8778724658488294,
+      "r2": 0.7296235591773708
+    },
+    "curvature": {
+      "main_zone_rmse_mm": 7.686960831752246,
+      "main_zone_mae_mm": 6.776629532849716,
+      "main_zone_mape_percent": 14.562863432431847,
+      "main_zone_bias_mm": -6.670798647193498,
+      "maximum_depth_rmse_mm": 7.9325436796892275,
+      "all_station_rmse_mm": 7.136537106939616,
+      "outer_rmse_mm": 6.8871880878356935,
+      "mae_mm": 5.90455059432182,
+      "mape_percent": 34.820141038769705,
+      "bias_mm": 0.8980414226613722,
+      "r2": 0.7379198592566394
+    },
+    "shared_shape": {
+      "main_zone_rmse_mm": 7.443883252854517,
+      "main_zone_mae_mm": 6.439033209085015,
+      "main_zone_mape_percent": 13.775619255626475,
+      "main_zone_bias_mm": -6.439033209085015,
+      "maximum_depth_rmse_mm": 6.911933955967021,
+      "all_station_rmse_mm": 6.535694326335482,
+      "outer_rmse_mm": 6.105253120136488,
+      "mae_mm": 5.042634668083565,
+      "mape_percent": 31.104302088025882,
+      "bias_mm": 0.8307436950395101,
+      "r2": 0.7801924928428658
+    },
+    "hard_pinn": {
+      "main_zone_rmse_mm": 7.692040753598924,
+      "main_zone_mae_mm": 6.781716247263527,
+      "main_zone_mape_percent": 14.573346436134232,
+      "main_zone_bias_mm": -6.677501052803682,
+      "maximum_depth_rmse_mm": 7.9369804136118445,
+      "all_station_rmse_mm": 7.135629240324415,
+      "outer_rmse_mm": 6.883412501790578,
+      "mae_mm": 5.903638499904304,
+      "mape_percent": 34.80644562378263,
+      "bias_mm": 0.8943800579641793,
+      "r2": 0.7379865354813913
+    }
+  }
+}

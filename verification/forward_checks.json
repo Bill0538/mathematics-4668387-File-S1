@@ -1,0 +1,156 @@
+{
+  "forward_cases": [
+    {
+      "case": "irregular_operation",
+      "maximum_ode_error_mm": 4.440892098500626e-16,
+      "exact_end_mm": 3.93725,
+      "monotonicity_pass": true,
+      "points": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "exact": [
+        2.0,
+        2.28,
+        2.41125,
+        2.41125,
+        3.16725,
+        3.93725
+      ]
+    },
+    {
+      "case": "no_operation",
+      "maximum_ode_error_mm": 0.0,
+      "exact_end_mm": 2.0,
+      "monotonicity_pass": true,
+      "points": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "exact": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "case": "zero_rate",
+      "maximum_ode_error_mm": 0.0,
+      "exact_end_mm": 2.0,
+      "monotonicity_pass": true,
+      "points": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "exact": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "case": "missing_observed_only",
+      "maximum_ode_error_mm": 4.440892098500626e-16,
+      "exact_end_mm": 3.533,
+      "monotonicity_pass": true,
+      "points": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "exact": [
+        2.0,
+        2.28,
+        2.28,
+        2.28,
+        3.2249999999999996,
+        3.533
+      ]
+    }
+  ],
+  "event_window_integral": 5.125,
+  "event_max_overlap_pass": true,
+  "signed_observation_fit_pass": true,
+  "inverse_perturbations": [
+    {
+      "delta_A": -0.9,
+      "coefficient_error": 3.800000000000001,
+      "equation10_bound": 3.8000000000000016
+    },
+    {
+      "delta_A": -0.5,
+      "coefficient_error": 0.44000000000000006,
+      "equation10_bound": 0.44
+    },
+    {
+      "delta_A": -0.1,
+      "coefficient_error": 0.06666666666666665,
+      "equation10_bound": 0.06666666666666668
+    },
+    {
+      "delta_A": 0.1,
+      "coefficient_error": 0.018181818181818188,
+      "equation10_bound": 0.06666666666666668
+    },
+    {
+      "delta_A": 0.5,
+      "coefficient_error": 0.12,
+      "equation10_bound": 0.44
+    }
+  ],
+  "near_singular": [
+    {
+      "epsilon": 1.0,
+      "sigma_min": 0.5176380902050415,
+      "product_coefficient_error": 9.999999999621423e-06,
+      "inverse_singular_bound": 1.931851652578137e-05
+    },
+    {
+      "epsilon": 0.1,
+      "sigma_min": 0.05767091264643534,
+      "product_coefficient_error": 0.0001000000000015433,
+      "inverse_singular_bound": 0.00017339763740704568
+    },
+    {
+      "epsilon": 0.01,
+      "sigma_min": 0.005773438542222749,
+      "product_coefficient_error": 0.000999999999985235,
+      "inverse_singular_bound": 0.0017320700526847635
+    },
+    {
+      "epsilon": 0.001,
+      "sigma_min": 0.0005773502050395996,
+      "product_coefficient_error": 0.009999999999955378,
+      "inverse_singular_bound": 0.017320510000189773
+    },
+    {
+      "epsilon": 0.0001,
+      "sigma_min": 5.773502685481255e-05,
+      "product_coefficient_error": 0.10000000000276543,
+      "inverse_singular_bound": 0.17320508094933781
+    }
+  ],
+  "reused_event_kernel_sha256": "0ebce2880b20fe14255190223a72ab616e30bbcc092ea8b81775431b2d7d1271",
+  "missingness_scope": "Observed-only zero contribution is a lower exposure scenario, never a shutdown classification"
+}

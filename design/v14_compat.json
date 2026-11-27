@@ -1,0 +1,33 @@
+{
+ "interval": [
+  1.918470444782948,
+  2.4263686990234663
+ ],
+ "rollers": {
+  "roller_1": {
+   "floor_mm": 0.9249999999999998,
+   "minimum_mm": 1.2591469591125244,
+   "minimizing_ratio": 2.4263686990234663
+  },
+  "roller_2": {
+   "floor_mm": 1.2000000000000002,
+   "minimum_mm": 1.757575836464779,
+   "minimizing_ratio": 2.300001073877154
+  },
+  "roller_3": {
+   "floor_mm": 2.825,
+   "minimum_mm": 2.825,
+   "minimizing_ratio": 1.918470444782948
+  }
+ },
+ "pooled": {
+  "floor_mm": 2.825,
+  "minimum_mm": 2.825,
+  "minimizing_ratio": 1.918470444782948
+ },
+ "centre_wear_ratio_range": [
+  1.4820121648601807,
+  1.8743619106394844
+ ],
+ "centre_wear_ratio_recorded": 1.7001011098902088
+}

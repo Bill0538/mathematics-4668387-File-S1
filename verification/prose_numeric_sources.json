@@ -1,0 +1,32 @@
+{
+  "purpose": "Source pointers for existing prose-only numerical checks; no new fitting or field experiment",
+  "inputs": [
+    "data/exposure_rows.json",
+    "predictions/hard_pinn_seedwise.json"
+  ],
+  "input_sha256": {
+    "data/exposure_rows.json": "fe40d3554333cc15b160eff63a19c0e5cf4e515c612a9828982585e1b47a6b94",
+    "predictions/hard_pinn_seedwise.json": "b1005f564270d0bac06b8bfd6fee8ce277bc9f0c4c5027cd7d6c9014a3f4afd3"
+  },
+  "hard_fit_invariance": {
+    "reference_clock": "operating",
+    "matched_by": "seed",
+    "anchor_max_abs_difference_mm": 0,
+    "increment_max_abs_difference_mm": 1.7763568394002505e-15,
+    "increment_definition": "K_mm_per_active_hour times hard_fit_floating_point_reductions[forcing].training_exposure; archival field name retained"
+  },
+  "equivalent_interval": {
+    "reference_operating_hours": 20000,
+    "reference_kind": "designer-stated warranty for new roll tires, in actual operating hours from new installation, as reported by the authors",
+    "formula": "T_equivalent = 20000 * pooled_three_level_EOH_per_active_hour / scenario_mean_factor",
+    "first_interval_hours": 22235.31189686,
+    "second_interval_hours": 19092.54536624,
+    "no_events_recorded_mean_pressure_hours": 28434.07456562624,
+    "no_events_pressure_factor": 1.0115416593828837,
+    "scope": "Exposure-equivalent scenarios, not verified operating-life extension"
+  },
+  "archival_prose_limits": {
+    "boundary_shift_0035_mm": "Confidential buffered inputs required; no precise supporting public record located in this correction audit",
+    "roller_eoh_upper_ranges": "Quoted historical upper values could not be recovered from the stated public mean-factor rule; do not relabel another calculation as their verification"
+  }
+}

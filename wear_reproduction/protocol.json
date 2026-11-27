@@ -1,0 +1,58 @@
+{
+  "version": "paperB-20261011-v1",
+  "evaluation": "Retrospective held-out-label conditional reconstruction; target labels already publicly exposed in prior work",
+  "bucket_seconds": 600,
+  "detector": {
+    "version": "trailing-pressure-quantile-v1",
+    "trailing_buckets": 6,
+    "minimum_active_seconds": 300,
+    "quantiles_L_M_H": [0.75, 0.90, 0.98],
+    "calibration": "Only Interval 1 active pressure; trailing active-second weighted mean",
+    "trigger": "Upward severity transition; availability at end of completed bucket; invalid trailing coverage resets previous category",
+    "ordinary": "L",
+    "overlap": "Maximum severity, never multiplicative",
+    "window_hours": 24,
+    "window_sensitivity_hours": [6, 24, 72]
+  },
+  "weights_H_M_L": [2.142857142857143, 1.4285714285714286, 1.0],
+  "two_level_weights_H_M_L": [1.4285714285714286, 1.4285714285714286, 1.0],
+  "weight_box": "1 <= w_M <= w_H <= 3; grid spacing 0.05 plus exact triangular vertex extrema",
+  "unknown_pressure_ratio_cap": 2.0,
+  "unknown_bound_scope": "Conditional scenario for unknown slots only, not a physically certified bound or confidence interval",
+  "measurement_radii_mm": [0.5, 1.0, 2.0, 3.0],
+  "boundary_shift_hours": [-9, 0, 9],
+  "anchor": "Joint latent b>=0,K>=0 least squares on original first two readings; no clipping observations",
+  "spatial": {
+    "independent_exact": "Nonnegative increment and latent intercept",
+    "regularized_exact": "Second station differences of training increment; alpha=1; separate roller shapes",
+    "shared_shape": "Rank-one nonnegative training increment across rollers, restrictive ablation",
+    "alpha": 1.0
+  },
+  "neural": {
+    "architecture": "One hidden layer, eight tanh units; N(x,tau/T_train) with 3 softplus outputs; G(x) with 3 softplus outputs; 30 nonnegative latent initial depths",
+    "seeds": [11, 23, 37, 51, 71],
+    "optimizer": "Adam",
+    "learning_rate": 0.01,
+    "updates": 3000,
+    "residual_weight": 10.0,
+    "spatial_weight": 0.01,
+    "wear_scale_mm": 1.0,
+    "time_scale": "Observed Interval 1 active hours",
+    "observation_quadrature_nodes": 128,
+    "verification_quadrature_nodes": [256, 512],
+    "residual_quadrature": "512 operating-time cells split at training boundary; exact piecewise forcing first and second moments; midpoint neural rate",
+    "verification_residual": "Independent quarter and three-quarter nodes in every nonempty forcing bucket",
+    "conditional_horizon": "Residual uses both intervals' observed operating inputs, never Inspection 3 wear",
+    "hard_physics": "Same G,b,spatial regularizer and budget with exact cumulative forcing",
+    "selection": "Fixed budget and all seeds retained; manufactured pilot before field evaluation; no target selection"
+  },
+  "scenario_at_inspection_2": "Future calendar duration times training observed weighted exposure/calendar duration; independent of later events",
+  "claim_limits": [
+    "No significance tests",
+    "No learned physical severity weights",
+    "No identified material Archard coefficient",
+    "No prospective or independent field validation",
+    "No calibrated probabilistic RUL",
+    "Scenario and seed ranges are not confidence intervals"
+  ]
+}
